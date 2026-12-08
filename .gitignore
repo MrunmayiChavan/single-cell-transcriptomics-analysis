@@ -1,0 +1,35 @@
+# Single-cell data matrices and large objects (never commit raw/processed datasets)
+data/raw/
+data/processed/
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.mtx.gz
+*.tsv.gz
+*.fastq
+*.fastq.gz
+*.bam
+
+# Outputs and rendered figures (keep README.md files only)
+results/*
+!results/README.md
+figures/*.png
+figures/*.pdf
+figures/*.svg
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS and environment files
+.DS_Store
+Thumbs.db
+.env

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this single-cell transcriptomics workflow, please cite it using the metadata below."
+type: software
+title: "single-cell-transcriptomics-analysis: Reproducible scRNA-seq QC, Annotation, and Donor-Level Pseudobulk DE Framework"
+version: 0.1.0
+date-released: "2026-12-07"
+license: MIT
+# TODO: Confirm and replace author-information placeholders before public release.
+authors:
+  - family-names: "<AUTHOR_FAMILY_NAME_REQUIRED>"
+    given-names: "<AUTHOR_GIVEN_NAME_REQUIRED>"
+keywords:
+  - single-cell-rna-seq
+  - scanpy
+  - anndata
+  - pseudobulk
+  - pydeseq2
+  - scrublet
+  - scvi-tools
+references:
+  - type: article
+    title: "Multiplexed droplet single-cell RNA-sequencing using natural genetic variation"
+    authors:
+      - family-names: "Kang"
+        given-names: "Hyun Min"
+    journal: "Nature Biotechnology"
+    year: 2018
+    volume: 36
+    issue: 1
+    pages: "89-94"
+    doi: "10.1038/nbt.4042"
+  - type: article
+    title: "Confronting false discoveries in single-cell differential expression"
+    authors:
+      - family-names: "Squair"
+        given-names: "Jordan W."
+    journal: "Nature Communications"
+    year: 2021
+    volume: 12
+    pages: "5692"
+    doi: "10.1038/s41467-021-25960-2"
